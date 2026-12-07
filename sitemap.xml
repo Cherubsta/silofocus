@@ -1,28 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-
-<url>
-  <loc>https://silofocus.com/</loc>
-  <lastmod>2021-03-26T21:00:59+00:00</lastmod>
-</url>
-
-<url>
-  <loc>https://silofocus.com/support</loc>
-  <lastmod>2021-03-26T21:00:59+00:00</lastmod>
-</url>
-
-<url>
-  <loc>https://silofocus.com/privacy</loc>
-  <lastmod>2021-03-26T21:00:59+00:00</lastmod>
-</url>
-
-<url>
-  <loc>https://silofocus.com/terms</loc>
-  <lastmod>2021-03-26T21:00:59+00:00</lastmod>
-</url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://silofocus.com/</loc></url>
+  <url><loc>https://silofocus.com/privacy</loc></url>
+  <url><loc>https://silofocus.com/terms</loc></url>
+  <url><loc>https://silofocus.com/blog/</loc></url>
+  <url><loc>https://silofocus.com/study-timer/</loc></url>
+  <url><loc>https://silofocus.com/custom-focus-timer/</loc></url>
+  <url><loc>https://silofocus.com/pomodoro-timer/</loc></url>
+  <url><loc>https://silofocus.com/blog/pomodoro-on-apple-watch/</loc></url>
+  <url><loc>https://silofocus.com/blog/pomodoro-intervals/</loc></url>
+  <url><loc>https://silofocus.com/blog/focus-without-checking-phone/</loc></url>
+  <url><loc>https://silofocus.com/blog/pomodoro-for-studying/</loc></url>
+  <url><loc>https://silofocus.com/blog/apple-watch-pomodoro-complication/</loc></url>
+  <url><loc>https://silofocus.com/blog/pomodoro-technique-beginners-guide/</loc></url>
+  <url><loc>https://silofocus.com/blog/apple-watch-focus-without-iphone/</loc></url>
+  <url><loc>https://silofocus.com/blog/pomodoro-breaks/</loc></url>
+  <url><loc>https://silofocus.com/blog/apple-watch-productivity/</loc></url>
+  <url><loc>https://silofocus.com/blog/pomodoro-task-planning/</loc></url>
 </urlset>
