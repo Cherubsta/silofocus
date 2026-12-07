@@ -519,6 +519,36 @@ button:focus-visible {
   }
 }
 
+@media (min-width: 992px) {
+  .hero {
+    display: grid;
+    grid-template-columns: auto minmax(0, 29rem);
+    justify-content: center;
+    column-gap: 70px;
+  }
+
+  .hero-message,
+  .hero-visual {
+    max-width: none;
+    padding-inline: 0;
+  }
+
+  .hero-watch {
+    float: none;
+    margin: 40px 0;
+  }
+
+  .home-feature {
+    column-gap: clamp(24px, calc(5vw - 28px), 36px);
+  }
+}
+
+@media (min-width: 1200px) {
+  .hero {
+    grid-template-columns: auto minmax(0, 35rem);
+  }
+}
+
 @media (max-width: 767px) {
   .hero-watch {
     height: clamp(230px, 60vw, 305px);
